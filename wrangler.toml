@@ -1,0 +1,12 @@
+name = "model-ping-bot"
+main = "src/index.js"
+compatibility_date = "2026-04-24"
+
+# 使用现有的 KV 命名空间
+[[kv_namespaces]]
+binding = "LOGS"
+id = "bb9d5c487cc146e3b456d5290baff423"
+
+# 定时触发器 - 每小时执行一次
+[triggers]
+crons = ["0 * * * *"]
