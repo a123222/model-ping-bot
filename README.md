@@ -16,7 +16,7 @@ AI模型定时监控与状态检测系统 - 基于 Cloudflare Workers 的轻量�
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/model-ping-bot.git
+git clone https://github.com/a123222/model-ping-bot.git
 cd model-ping-bot
 ```
 
